@@ -92,3 +92,7 @@ Run the notebook from the repository root or from `notebooks/`. Each figure is w
 ## Acknowledgments
 
 This research was supported by the São Paulo Research Foundation (FAPESP), grant 2024/01610-1, and the National Council for Scientific and Technological Development (CNPq), grants 305220/2022-5 and 446053/2023-6.
+
+## License
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), see [LICENSE](LICENSE).
